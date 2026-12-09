@@ -1,0 +1,236 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fitZone</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-image:url(gym2.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 100vh;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 70px;
+        }
+        .logo h1{
+            color: purple;
+            font-size: 38px;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+
+        }
+        nav ul li{
+            margin: 0px 20px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: 25px;
+        }
+        nav ul li a:hover{
+            color:purple;
+        }
+        
+        .buttons button{
+            border: 2px solid white;
+            padding: 10px 20px;
+            background-color: purple;
+            color: white;
+            border-radius: 7px;
+            margin-left: 10px;
+            cursor: pointer;
+            font-size 20px;;
+
+        }
+        .hero{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding:80px;
+        }
+        .content{
+            width:50%;
+            color:white;
+        }
+        .content h1{
+            font-size: 60px;
+            margin-bottom: 30px;
+        }
+       .content p{
+        font-size: 23px;
+        line-height: 35px;
+        margin-bottom: 30px;
+       }
+
+       .join-btn{
+        padding: 15px 35px;
+        background-color: purple;
+        border: none;
+        color: black;
+        border-radius: white;
+        border-radius: 7px;
+        cursor:pointer;
+       }
+       .join-btn.hover{
+        background-color: aquamarine;
+        color:black:
+       }
+       .form{
+        /*border:2px solid red;*/
+        width: 350px;
+        background: rgb(255,255,255,.12);
+        padding:35px;
+        border: 2px solid whitesmoke;
+        border-radius:12px ;
+       }
+       .form h3 {
+        text-align: center;
+        color: whitesmoke;
+        font-size: 30px;
+        margin-bottom: 20px;
+       }
+    .form input{
+        width: 100%;
+        padding: 12px;
+        margin: 12px;
+        border-radius: 5px;
+    }
+    .form button{
+        width: 100%;
+        padding: 12px;
+        background-color: orange;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 19px;
+
+
+    }
+.form button:hover{
+    background-color: white;
+    color: black;
+}
+@media
+( max-width:728px){
+   header{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+   }
+   nav ul{
+    flex:column;
+    text-align: center;
+   }
+   .hero{
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+   }
+
+}
+
+#datetime{
+    color: white;
+    font-size: 18px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>fitZone</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                 <li><a href="">About</a></li>
+                  <li><a href="">Program</a></li>
+                   <li><a href="">Trainer</a></li>
+                    <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+
+        <p id="datetime"></p>
+  
+
+        <div class="buttons">
+            <button onclick="joinNow()">Join Now</button>
+            <button>Contact</button>
+        </div>
+    </header>
+    <section class="hero">
+    <div class="content">
+        <h1>BUILD YOUR DREAM BODY</h1>
+        <p>Join our professional fitness center and transform your body with experience trainers and modern equipment.</p>
+        <button class="join-btn" onclick="starttoday()">Start Today</button>
+    </div>
+    <form onsubmit="register(event)" class="form" action="">
+        <h3>join the best gym of gaindakot</h3>
+        <div class="form-group">
+            <input type="text" name="" placeholder="Enter your name" id="">
+        </div>
+             <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Age" id="">
+        </div>
+             <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Gender" id="">
+        </div>
+             <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Location " id="">
+        </div>
+            <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Email" id="">
+        </div>
+            <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Number" id="">
+        </div>
+        <button>Login</button>
+        
+    </form>
+    </section>
+    <script>
+        function joinNow(){
+            let name = prompt(" enter your name!!");
+            if(name){
+                alert("welcome to fitzone ," + name + "!");
+            
+            }
+        }
+        function starttoday(){
+            let choice =confirm("do you want to start ypurfitness journey??")
+            if (choice){
+                alert("great!welcome to fitzone");
+            }else{
+                alert("no problem, you can start anytime");
+            }
+        }
+            function register(event){
+                alert("Login successfully");
+            }
+
+        
+            function showdatetime(){
+                let now=new Date();
+                document.getElementById("datetime").innerHTML=now.toLocaleString();
+            }
+            setInterval(showdatetime,1000);
+
+    
+    </script>
+</body>
+</html>

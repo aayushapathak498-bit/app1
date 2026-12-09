@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding:0 px;
+            margin: 0px;
+        }
+        .parent{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3,400px);
+            gap: 10px;
+        }
+        .greena{
+            background-color: chartreuse;
+            grid-row: span 3;
+        }
+        .greenb{
+            background-color: chartreuse;
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+        .reda{
+            background-color: crimson;
+            grid-column: span 1;
+            grid-row: span 1;
+            
+        }
+        .yellowa{
+            background-color: darkgoldenrod;
+        }
+        .redb{
+            background-color: crimson;
+        }
+         .greenc{
+            background-color: chartreuse;
+            grid-row: span 2;
+            grid-column: span 1;
+        }
+        
+        .redc{
+            background-color: crimson;
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .yellowb{
+            background-color: darkgoldenrod;
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="greena"></div>
+        <div class="greenb"></div>
+        <div class="reda"></div>
+        <div class="yellowa"></div>
+        <div class="redb"></div>
+        <div class="greenc"></div>
+        <div class="redc"></div>
+        <div class="yellowb"></div>
+        
+    </div>
+    
+</body>
+</html>
